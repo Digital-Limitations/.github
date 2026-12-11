@@ -1,4 +1,6 @@
-# Digital Limitations
+<p align="center">
+  <img src="./digital_limitations_banner.jpg" alt="Digital Limitations" width="100%">
+</p>
 
 ### Beyond the boundaries.
 
